@@ -1,188 +1,186 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="es">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.5">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #cacaca; -webkit-text-stroke: #cacaca}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #8cd3fe; -webkit-text-stroke: #8cd3fe}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #cacaca; -webkit-text-stroke: #cacaca; min-height: 16.0px}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6d7378; -webkit-text-stroke: #6d7378}
-    span.s1 {font-kerning: none; background-color: #171818}
-    span.s2 {font-kerning: none; color: #8cd3fe; background-color: #171818; -webkit-text-stroke: 0px #8cd3fe}
-    span.s3 {font-kerning: none; color: #cacaca; background-color: #171818; -webkit-text-stroke: 0px #cacaca}
-    span.s4 {font-kerning: none; color: #d4d4d4; background-color: #171818; -webkit-text-stroke: 0px #d4d4d4}
-    span.s5 {font-kerning: none; color: #f67c30; background-color: #171818; -webkit-text-stroke: 0px #f67c30}
-    span.s6 {font-kerning: none}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>A-English Center | Premium Learning</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <!-- Iconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .video-overlay { background: linear-gradient(to bottom, rgba(15, 23, 42, 0.85) 0%, rgba(15, 23, 42, 0.5) 50%, rgba(248, 250, 252, 1) 100%); }
+        .glass { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade { animation: fadeIn 1s ease-out forwards; }
+    </style>
 </head>
-<body>
-<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
-<p class="p1"><span class="s1">&lt;html lang=</span><span class="s2">"es"</span><span class="s1">&gt;</span></p>
-<p class="p1"><span class="s1">&lt;head&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset=</span><span class="s2">"UTF-8"</span><span class="s1">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">    </span>&lt;meta name=</span><span class="s1">"viewport"</span><span class="s3"> content=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;A-English Center | Premium Learning&lt;/title&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">    </span>&lt;script src=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/script&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">    </span>&lt;link href=</span><span class="s1">"https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;display=swap"</span><span class="s3"> rel=</span><span class="s1">"stylesheet"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Iconos --&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">    </span>&lt;script src=</span><span class="s1">"https://unpkg.com/lucide@latest"</span><span class="s3">&gt;&lt;/script&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body </span><span class="s4">{</span><span class="s1"> font-family</span><span class="s4">:</span><span class="s1"> 'Inter'</span><span class="s4">,</span><span class="s1"> sans-serif; scroll-behavior</span><span class="s4">:</span><span class="s1"> smooth; </span><span class="s4">}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.video-overlay </span><span class="s4">{</span><span class="s1"> background</span><span class="s4">:</span><span class="s1"> linear-gradient(to bottom</span><span class="s4">,</span><span class="s1"> rgba(15</span><span class="s4">,</span><span class="s1"> </span><span class="s5">23</span><span class="s4">,</span><span class="s1"> </span><span class="s5">42</span><span class="s4">,</span><span class="s1"> </span><span class="s5">0.8</span><span class="s1">) </span><span class="s5">0</span><span class="s1">%</span><span class="s4">,</span><span class="s1"> rgba(15</span><span class="s4">,</span><span class="s1"> </span><span class="s5">23</span><span class="s4">,</span><span class="s1"> </span><span class="s5">42</span><span class="s4">,</span><span class="s1"> </span><span class="s5">0.4</span><span class="s1">) </span><span class="s5">50</span><span class="s1">%</span><span class="s4">,</span><span class="s1"> rgba(248</span><span class="s4">,</span><span class="s1"> </span><span class="s5">250</span><span class="s4">,</span><span class="s1"> </span><span class="s5">252</span><span class="s4">,</span><span class="s1"> </span><span class="s5">1</span><span class="s1">) </span><span class="s5">100</span><span class="s1">%); </span><span class="s4">}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.glass </span><span class="s4">{</span><span class="s1"> background</span><span class="s4">:</span><span class="s1"> rgba(255</span><span class="s4">,</span><span class="s1"> </span><span class="s5">255</span><span class="s4">,</span><span class="s1"> </span><span class="s5">255</span><span class="s4">,</span><span class="s1"> </span><span class="s5">0.1</span><span class="s1">); backdrop-filter</span><span class="s4">:</span><span class="s1"> blur(10px); border</span><span class="s4">:</span><span class="s1"> </span><span class="s5">1</span><span class="s1">px solid rgba(255</span><span class="s4">,</span><span class="s1"> </span><span class="s5">255</span><span class="s4">,</span><span class="s1"> </span><span class="s5">255</span><span class="s4">,</span><span class="s1"> </span><span class="s5">0.2</span><span class="s1">); </span><span class="s4">}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@keyframes fadeIn </span><span class="s4">{</span><span class="s1"> from </span><span class="s4">{</span><span class="s1"> opacity</span><span class="s4">:</span><span class="s1"> </span><span class="s5">0</span><span class="s1">; transform</span><span class="s4">:</span><span class="s1"> translateY(20px); </span><span class="s4">}</span><span class="s1"> to </span><span class="s4">{</span><span class="s1"> opacity</span><span class="s4">:</span><span class="s1"> </span><span class="s5">1</span><span class="s1">; transform</span><span class="s4">:</span><span class="s1"> translateY(0); </span><span class="s4">}</span><span class="s1"> </span><span class="s4">}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.animate-fade </span><span class="s4">{</span><span class="s1"> animation</span><span class="s4">:</span><span class="s1"> fadeIn </span><span class="s5">1</span><span class="s1">s ease-out forwards; </span><span class="s4">}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
-<p class="p2"><span class="s3">&lt;body class=</span><span class="s1">"bg-slate-50 text-slate-900"</span><span class="s3">&gt;</span></p>
-<p class="p3"><span class="s6"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- WhatsApp Flotante --&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">    </span>&lt;a href=</span><span class="s1">"https://wa.me/5491121624678"</span><span class="s3"> target=</span><span class="s1">"_blank"</span><span class="s3"> class=</span><span class="s1">"fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center group"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;i data-lucide=</span><span class="s2">"message-circle"</span><span class="s1">&gt;&lt;/i&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">        </span>&lt;span class=</span><span class="s1">"max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-2 transition-all duration-500 whitespace-nowrap font-bold"</span><span class="s3">&gt;¿Dudas? Escríbenos&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/a&gt;</span></p>
-<p class="p3"><span class="s6"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Navbar --&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">    </span>&lt;nav id=</span><span class="s1">"navbar"</span><span class="s3"> class=</span><span class="s1">"fixed w-full z-40 transition-all duration-300 py-6"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">        </span>&lt;div class=</span><span class="s1">"container mx-auto px-6 flex justify-between items-center"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">            </span>&lt;div class=</span><span class="s1">"flex items-center space-x-2"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class=</span><span class="s2">"bg-blue-600 p-1.5 rounded-lg"</span><span class="s1">&gt;&lt;i data-lucide=</span><span class="s2">"book-open"</span><span class="s1"> class=</span><span class="s2">"text-white"</span><span class="s1">&gt;&lt;/i&gt;&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class=</span><span class="s2">"text-2xl font-bold text-white"</span><span class="s1"> id=</span><span class="s2">"logo-text"</span><span class="s1">&gt;A-English&lt;span class=</span><span class="s2">"text-blue-500"</span><span class="s1">&gt;.&lt;/span&gt;&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">            </span>&lt;div class=</span><span class="s1">"hidden md:flex items-center space-x-8 text-white/90 font-semibold"</span><span class="s3"> id=</span><span class="s1">"nav-links"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;a href=</span><span class="s1">"#cursos"</span><span class="s3"> class=</span><span class="s1">"hover:text-blue-400 transition-colors"</span><span class="s3">&gt;Cursos&lt;/a&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;a href=</span><span class="s1">"#metodologia"</span><span class="s3"> class=</span><span class="s1">"hover:text-blue-400 transition-colors"</span><span class="s3">&gt;Metodología&lt;/a&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;a href=</span><span class="s1">"#contacto"</span><span class="s3"> class=</span><span class="s1">"bg-blue-600 text-white px-6 py-2.5 rounded-full hover:bg-blue-700 transition-all"</span><span class="s3">&gt;Empezar ahora&lt;/a&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</span></p>
-<p class="p3"><span class="s6"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Hero Section --&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">    </span>&lt;section class=</span><span class="s1">"relative h-screen flex items-center overflow-hidden bg-slate-900"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">        </span>&lt;div class=</span><span class="s1">"absolute inset-0 z-0"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;video autoplay muted loop playsinline class=</span><span class="s2">"w-full h-full object-cover opacity-50"</span><span class="s1">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;source src=</span><span class="s1">"https://assets.mixkit.co/videos/preview/mixkit-group-of-friends-studying-in-the-university-library-4103-large.mp4"</span><span class="s3"> type=</span><span class="s1">"video/mp4"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/video&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">            </span>&lt;div class=</span><span class="s1">"absolute inset-0 video-overlay"</span><span class="s3">&gt;&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p3"><span class="s6"></span><br></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">        </span>&lt;div class=</span><span class="s1">"container mx-auto px-6 relative z-10"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class=</span><span class="s2">"max-w-4xl animate-fade"</span><span class="s1">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;div class=</span><span class="s1">"inline-flex items-center space-x-2 bg-blue-500/20 backdrop-blur-md border border-blue-400/30 text-blue-300 px-4 py-2 rounded-full mb-8"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;i data-lucide=</span><span class="s2">"zap"</span><span class="s1"> class=</span><span class="s2">"w-4 h-4"</span><span class="s1">&gt;&lt;/i&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;span class=</span><span class="s2">"text-xs font-bold uppercase tracking-widest"</span><span class="s1">&gt;Inscripciones </span><span class="s5">2024</span><span class="s1"> Abiertas&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h1 class=</span><span class="s2">"text-5xl md:text-8xl font-black text-white leading-tight mb-6"</span><span class="s1">&gt;Hablá Inglés &lt;br&gt;&lt;span class=</span><span class="s2">"text-blue-400"</span><span class="s1">&gt;Sin Fronteras.&lt;/span&gt;&lt;/h1&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p class=</span><span class="s2">"text-lg md:text-xl text-slate-200 mb-10 max-w-2xl"</span><span class="s1">&gt;Clases personalizadas y profesores certificados para que logres fluidez real desde el primer día.&lt;/p&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;div class=</span><span class="s1">"flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                    </span>&lt;a href=</span><span class="s1">"#contacto"</span><span class="s3"> class=</span><span class="s1">"bg-blue-600 hover:bg-blue-500 text-white px-10 py-5 rounded-2xl font-bold text-lg transition-all text-center shadow-xl shadow-blue-600/30"</span><span class="s3">&gt;Empezar ahora&lt;/a&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                    </span>&lt;a href=</span><span class="s1">"https://wa.me/5491121624678"</span><span class="s3"> class=</span><span class="s1">"glass text-white px-10 py-5 rounded-2xl font-bold text-lg text-center hover:bg-white/20 transition-all"</span><span class="s3">&gt;Test de Nivel&lt;/a&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p3"><span class="s6"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Cursos --&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">    </span>&lt;section id=</span><span class="s1">"cursos"</span><span class="s3"> class=</span><span class="s1">"py-24 bg-slate-50"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">        </span>&lt;div class=</span><span class="s1">"container mx-auto px-6"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class=</span><span class="s2">"text-center mb-16"</span><span class="s1">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;h2 class=</span><span class="s1">"text-blue-600 font-bold uppercase tracking-widest text-sm mb-4"</span><span class="s3">&gt;Nuestros Programas&lt;/h2&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h3 class=</span><span class="s2">"text-4xl font-black text-slate-900"</span><span class="s1">&gt;Cursos a tu medida&lt;/h3&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">            </span>&lt;div class=</span><span class="s1">"grid md:grid-cols-3 gap-8"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Card </span><span class="s5">1</span><span class="s1"> --&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;div class=</span><span class="s1">"bg-white p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all border border-slate-100 group"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                    </span>&lt;div class=</span><span class="s1">"bg-blue-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide=</span><span class="s2">"globe"</span><span class="s1"> class=</span><span class="s2">"text-blue-600 group-hover:text-white"</span><span class="s1">&gt;&lt;/i&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h4 class=</span><span class="s2">"text-2xl font-bold mb-4"</span><span class="s1">&gt;Business English&lt;/h4&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;p class=</span><span class="s2">"text-slate-600 mb-6"</span><span class="s1">&gt;Dominá presentaciones y negociaciones internacionales.&lt;/p&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                    </span>&lt;a href=</span><span class="s1">"#contacto"</span><span class="s3"> class=</span><span class="s1">"text-blue-600 font-bold flex items-center"</span><span class="s3">&gt;Saber más &lt;i data-lucide=</span><span class="s1">"chevron-right"</span><span class="s3"> class=</span><span class="s1">"ml-1 w-4 h-4"</span><span class="s3">&gt;&lt;/i&gt;&lt;/a&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Card </span><span class="s5">2</span><span class="s1"> --&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;div class=</span><span class="s1">"bg-white p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all border border-slate-100 group"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                    </span>&lt;div class=</span><span class="s1">"bg-amber-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 transition-colors"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide=</span><span class="s2">"star"</span><span class="s1"> class=</span><span class="s2">"text-amber-500 group-hover:text-white"</span><span class="s1">&gt;&lt;/i&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h4 class=</span><span class="s2">"text-2xl font-bold mb-4"</span><span class="s1">&gt;Exámenes&lt;/h4&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;p class=</span><span class="s2">"text-slate-600 mb-6"</span><span class="s1">&gt;Preparación para First (FCE)</span><span class="s4">,</span><span class="s1"> Advanced (CAE) y IELTS.&lt;/p&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                    </span>&lt;a href=</span><span class="s1">"#contacto"</span><span class="s3"> class=</span><span class="s1">"text-blue-600 font-bold flex items-center"</span><span class="s3">&gt;Saber más &lt;i data-lucide=</span><span class="s1">"chevron-right"</span><span class="s3"> class=</span><span class="s1">"ml-1 w-4 h-4"</span><span class="s3">&gt;&lt;/i&gt;&lt;/a&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Card </span><span class="s5">3</span><span class="s1"> --&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;div class=</span><span class="s1">"bg-white p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all border border-slate-100 group"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                    </span>&lt;div class=</span><span class="s1">"bg-emerald-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-500 transition-colors"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide=</span><span class="s2">"users"</span><span class="s1"> class=</span><span class="s2">"text-emerald-500 group-hover:text-white"</span><span class="s1">&gt;&lt;/i&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h4 class=</span><span class="s2">"text-2xl font-bold mb-4"</span><span class="s1">&gt;Conversación&lt;/h4&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;p class=</span><span class="s2">"text-slate-600 mb-6"</span><span class="s1">&gt;Fluidez real y pérdida de timidez al hablar.&lt;/p&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                    </span>&lt;a href=</span><span class="s1">"#contacto"</span><span class="s3"> class=</span><span class="s1">"text-blue-600 font-bold flex items-center"</span><span class="s3">&gt;Saber más &lt;i data-lucide=</span><span class="s1">"chevron-right"</span><span class="s3"> class=</span><span class="s1">"ml-1 w-4 h-4"</span><span class="s3">&gt;&lt;/i&gt;&lt;/a&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p3"><span class="s6"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Contacto --&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">    </span>&lt;section id=</span><span class="s1">"contacto"</span><span class="s3"> class=</span><span class="s1">"py-24 bg-white"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">        </span>&lt;div class=</span><span class="s1">"container mx-auto px-6"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">            </span>&lt;div class=</span><span class="s1">"bg-slate-900 rounded-[3rem] p-8 md:p-20 text-white flex flex-col lg:flex-row gap-16"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class=</span><span class="s2">"lg:w-1/2"</span><span class="s1">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h2 class=</span><span class="s2">"text-4xl md:text-6xl font-black mb-8"</span><span class="s1">&gt;¿Listo para &lt;br&gt;&lt;span class=</span><span class="s2">"text-blue-400"</span><span class="s1">&gt;empezar?&lt;/span&gt;&lt;/h2&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class=</span><span class="s2">"space-y-6"</span><span class="s1">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                        </span>&lt;a href=</span><span class="s1">"https://wa.me/5491121624678"</span><span class="s3"> class=</span><span class="s1">"flex items-center p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-all"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide=</span><span class="s2">"message-circle"</span><span class="s1"> class=</span><span class="s2">"text-[#25D366] mr-4"</span><span class="s1">&gt;&lt;/i&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class=</span><span class="s2">"text-xs text-slate-500 uppercase font-bold"</span><span class="s1">&gt;WhatsApp&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class=</span><span class="s2">"text-lg"</span><span class="s1">&gt;+54 </span><span class="s5">9</span><span class="s1"> </span><span class="s5">11</span><span class="s1"> </span><span class="s5">2162-4678</span><span class="s1">&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                        </span>&lt;a href=</span><span class="s1">"mailto:info@aenglishcenter.com.ar"</span><span class="s3"> class=</span><span class="s1">"flex items-center p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-all"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide=</span><span class="s2">"mail"</span><span class="s1"> class=</span><span class="s2">"text-blue-400 mr-4"</span><span class="s1">&gt;&lt;/i&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class=</span><span class="s2">"text-xs text-slate-500 uppercase font-bold"</span><span class="s1">&gt;Email&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class=</span><span class="s2">"text-lg"</span><span class="s1">&gt;info@aenglishcenter.com.ar&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                </span>&lt;div class=</span><span class="s1">"lg:w-1/2 bg-white rounded-3xl p-8 md:p-12 text-slate-900"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h4 class=</span><span class="s2">"text-2xl font-bold mb-8"</span><span class="s1">&gt;Solicitá información&lt;/h4&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                    </span>&lt;form onsubmit=</span><span class="s1">"event.preventDefault(); alert('¡Mensaje enviado! Nos contactaremos pronto.');"</span><span class="s3"> class=</span><span class="s1">"space-y-6"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                        </span>&lt;input type=</span><span class="s1">"text"</span><span class="s3"> placeholder=</span><span class="s1">"Nombre completo"</span><span class="s3"> class=</span><span class="s1">"w-full bg-slate-50 border-none rounded-xl p-4 outline-none focus:ring-2 focus:ring-blue-500"</span><span class="s3"> required&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                        </span>&lt;input type=</span><span class="s1">"email"</span><span class="s3"> placeholder=</span><span class="s1">"Email"</span><span class="s3"> class=</span><span class="s1">"w-full bg-slate-50 border-none rounded-xl p-4 outline-none focus:ring-2 focus:ring-blue-500"</span><span class="s3"> required&gt;</span></p>
-<p class="p2"><span class="s3"><span class="Apple-converted-space">                        </span>&lt;button class=</span><span class="s1">"w-full bg-blue-600 text-white font-bold py-5 rounded-2xl shadow-lg hover:bg-blue-700 transition-all"</span><span class="s3">&gt;Enviar Consulta&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/form&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p3"><span class="s6"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;</span></p>
-<p class="p4"><span class="s3"><span class="Apple-converted-space">        </span></span><span class="s1">// Inicializar Iconos</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>lucide.createIcons();</span></p>
-<p class="p3"><span class="s6"></span><br></p>
-<p class="p4"><span class="s3"><span class="Apple-converted-space">        </span></span><span class="s1">// Cambio de color de Navbar al hacer scroll</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>window.addEventListener('scroll'</span><span class="s4">,</span><span class="s1"> () =&gt; </span><span class="s4">{</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const nav = document.getElementById('navbar');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const logo = document.getElementById('logo-text');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const links = document.getElementById('nav-links');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (window.scrollY &gt; </span><span class="s5">50</span><span class="s1">) </span><span class="s4">{</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>nav.classList.add('bg-white'</span><span class="s4">,</span><span class="s1"> 'shadow-lg'</span><span class="s4">,</span><span class="s1"> 'py-4');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>nav.classList.remove('py-6');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>logo.classList.replace('text-white'</span><span class="s4">,</span><span class="s1"> 'text-slate-900');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>links.classList.replace('text-white/</span><span class="s5">90</span><span class="s1">'</span><span class="s4">,</span><span class="s1"> 'text-slate-600');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s4">}</span><span class="s1"> else </span><span class="s4">{</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>nav.classList.remove('bg-white'</span><span class="s4">,</span><span class="s1"> 'shadow-lg'</span><span class="s4">,</span><span class="s1"> 'py-4');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>nav.classList.add('py-6');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>logo.classList.replace('text-slate-900'</span><span class="s4">,</span><span class="s1"> 'text-white');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>links.classList.replace('text-slate-600'</span><span class="s4">,</span><span class="s1"> 'text-white/</span><span class="s5">90</span><span class="s1">');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s4">}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">}</span><span class="s1">);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- WhatsApp Flotante -->
+    <a href="https://wa.me/5491121624678" target="_blank" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center group">
+        <i data-lucide="message-circle"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-2 transition-all duration-500 whitespace-nowrap font-bold">¿Dudas? Escríbenos</span>
+    </a>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-40 transition-all duration-300 py-6">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-blue-600 p-1.5 rounded-lg"><i data-lucide="book-open" class="text-white"></i></div>
+                <span class="text-2xl font-bold text-white" id="logo-text">A-English<span class="text-blue-500">.</span></span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8 text-white/90 font-semibold" id="nav-links">
+                <a href="#cursos" class="hover:text-blue-400 transition-colors">Cursos</a>
+                <a href="#metodologia" class="hover:text-blue-400 transition-colors">Metodología</a>
+                <a href="#contacto" class="bg-blue-600 text-white px-6 py-2.5 rounded-full hover:bg-blue-700 transition-all">Empezar ahora</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center overflow-hidden bg-slate-900">
+        <div class="absolute inset-0 z-0">
+            <!-- Video de fondo mejorado -->
+            <video autoplay muted loop playsinline class="w-full h-full object-cover opacity-60">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-group-of-friends-studying-in-the-university-library-4103-large.mp4" type="video/mp4">
+            </video>
+            <div class="absolute inset-0 video-overlay"></div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl animate-fade">
+                <div class="inline-flex items-center space-x-2 bg-blue-500/20 backdrop-blur-md border border-blue-400/30 text-blue-300 px-4 py-2 rounded-full mb-8">
+                    <i data-lucide="zap" class="w-4 h-4"></i>
+                    <span class="text-xs font-bold uppercase tracking-widest">Inscripciones 2024 Abiertas</span>
+                </div>
+                <h1 class="text-5xl md:text-8xl font-black text-white leading-tight mb-6 tracking-tight">Hablá Inglés <br><span class="text-blue-400">Sin Fronteras.</span></h1>
+                <p class="text-lg md:text-xl text-slate-200 mb-10 max-w-2xl leading-relaxed">Clases personalizadas y profesores certificados para que logres fluidez real desde el primer día.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#contacto" class="bg-blue-600 hover:bg-blue-500 text-white px-10 py-5 rounded-2xl font-bold text-lg transition-all text-center shadow-xl shadow-blue-600/30">Empezar ahora</a>
+                    <a href="https://wa.me/5491121624678" class="glass text-white px-10 py-5 rounded-2xl font-bold text-lg text-center hover:bg-white/20 transition-all">Test de Nivel</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cursos -->
+    <section id="cursos" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4">Nuestros Programas</h2>
+                <h3 class="text-4xl font-black text-slate-900">Cursos a tu medida</h3>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all border border-slate-100 group">
+                    <div class="bg-blue-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
+                        <i data-lucide="globe" class="text-blue-600 group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Business English</h4>
+                    <p class="text-slate-600 mb-6">Dominá presentaciones y negociaciones internacionales.</p>
+                    <a href="#contacto" class="text-blue-600 font-bold flex items-center">Saber más <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></a>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all border border-slate-100 group">
+                    <div class="bg-amber-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 transition-colors">
+                        <i data-lucide="star" class="text-amber-500 group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Exámenes</h4>
+                    <p class="text-slate-600 mb-6">Preparación para First (FCE), Advanced (CAE) y IELTS.</p>
+                    <a href="#contacto" class="text-blue-600 font-bold flex items-center">Saber más <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></a>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all border border-slate-100 group">
+                    <div class="bg-emerald-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-500 transition-colors">
+                        <i data-lucide="users" class="text-emerald-500 group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Conversación</h4>
+                    <p class="text-slate-600 mb-6">Fluidez real y pérdida de timidez al hablar.</p>
+                    <a href="#contacto" class="text-blue-600 font-bold flex items-center">Saber más <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodología (Placeholder) -->
+    <section id="metodologia" class="py-24 bg-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h3 class="text-4xl font-black mb-6">Metodología 100% Práctica</h3>
+                <p class="text-slate-600 text-lg mb-6">No perdemos tiempo en gramática aburrida. Te enseñamos a comunicarte en situaciones reales desde la primera clase.</p>
+                <ul class="space-y-4">
+                    <li class="flex items-center space-x-3"><i data-lucide="check-circle" class="text-blue-600"></i> <span>Grupos reducidos</span></li>
+                    <li class="flex items-center space-x-3"><i data-lucide="check-circle" class="text-blue-600"></i> <span>Material digital exclusivo</span></li>
+                    <li class="flex items-center space-x-3"><i data-lucide="check-circle" class="text-blue-600"></i> <span>Clases grabadas para repaso</span></li>
+                </ul>
+            </div>
+            <div class="rounded-3xl overflow-hidden shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80" alt="Alumnos estudiando" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="bg-slate-900 rounded-[3rem] p-8 md:p-20 text-white flex flex-col lg:flex-row gap-16">
+                <div class="lg:w-1/2">
+                    <h2 class="text-4xl md:text-6xl font-black mb-8">¿Listo para <br><span class="text-blue-400">empezar?</span></h2>
+                    <div class="space-y-6">
+                        <a href="https://wa.me/5491121624678" class="flex items-center p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-all">
+                            <i data-lucide="message-circle" class="text-[#25D366] mr-4"></i>
+                            <div>
+                                <p class="text-xs text-slate-500 uppercase font-bold">WhatsApp</p>
+                                <p class="text-lg">+54 9 11 2162-4678</p>
+                            </div>
+                        </a>
+                        <a href="mailto:info@aenglishcenter.com.ar" class="flex items-center p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-all">
+                            <i data-lucide="mail" class="text-blue-400 mr-4"></i>
+                            <div>
+                                <p class="text-xs text-slate-500 uppercase font-bold">Email</p>
+                                <p class="text-lg">info@aenglishcenter.com.ar</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 bg-white rounded-3xl p-8 md:p-12 text-slate-900">
+                    <h4 class="text-2xl font-bold mb-8 text-center">Solicitá información</h4>
+                    <form onsubmit="event.preventDefault(); alert('¡Mensaje enviado! Nos contactaremos pronto.');" class="space-y-6">
+                        <input type="text" placeholder="Nombre completo" class="w-full bg-slate-50 border-none rounded-xl p-4 outline-none focus:ring-2 focus:ring-blue-500" required>
+                        <input type="email" placeholder="Email" class="w-full bg-slate-50 border-none rounded-xl p-4 outline-none focus:ring-2 focus:ring-blue-500" required>
+                        <button class="w-full bg-blue-600 text-white font-bold py-5 rounded-2xl shadow-lg hover:bg-blue-700 transition-all">Enviar Consulta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Inicializar Iconos
+        lucide.createIcons();
+
+        // Cambio de color de Navbar al hacer scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            const logo = document.getElementById('logo-text');
+            const links = document.getElementById('nav-links');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white', 'shadow-lg', 'py-4');
+                nav.classList.remove('py-6');
+                logo.classList.replace('text-white', 'text-slate-900');
+                links.classList.replace('text-white/90', 'text-slate-600');
+            } else {
+                nav.classList.remove('bg-white', 'shadow-lg', 'py-4');
+                nav.classList.add('py-6');
+                logo.classList.replace('text-slate-900', 'text-white');
+                links.classList.replace('text-slate-600', 'text-white/90');
+            }
+        });
+    </script>
 </body>
 </html>
