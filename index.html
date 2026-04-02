@@ -4,183 +4,378 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>A-English Center | Premium Learning</title>
+    <title>A-English Center | Centro de Idiomas Premium</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
-    <!-- Iconos -->
+    <!-- Fonts: Inter & Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <!-- Iconos Lucide -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
-        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
-        .video-overlay { background: linear-gradient(to bottom, rgba(15, 23, 42, 0.85) 0%, rgba(15, 23, 42, 0.5) 50%, rgba(248, 250, 252, 1) 100%); }
-        .glass { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); }
-        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-        .animate-fade { animation: fadeIn 1s ease-out forwards; }
+        :root {
+            --primary: #2563eb;
+            --secondary: #0f172a;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .font-outfit { font-family: 'Outfit', sans-serif; }
+        
+        /* Material Design & Smooth Transitions */
+        .transition-material {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Video Overlay con gradiente para legibilidad */
+        .hero-overlay {
+            background: linear-gradient(75deg, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.6) 60%, rgba(15, 23, 42, 0.3) 100%);
+        }
+
+        /* Glassmorphism para Navbar */
+        .nav-glass {
+            background: rgba(255, 255, 255, 0);
+            backdrop-filter: blur(0px);
+            transition: all 0.4s ease;
+        }
+
+        .nav-active {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(16px);
+            padding: 0.75rem 0 !important;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        /* Animaciones de Scroll (Reveal) */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Elevación de Cards estilo Material */
+        .card-material {
+            background: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 10px 30px -5px rgba(0,0,0,0.03);
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-material:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgba(37, 99, 235, 0.15);
+            border-color: rgba(37, 99, 235, 0.1);
+        }
+
+        /* Custom Selection Color */
+        ::selection { background: #bfdbfe; color: #1e40af; }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-900">
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
 
-    <!-- WhatsApp Flotante -->
-    <a href="https://wa.me/5491121624678" target="_blank" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center group">
-        <i data-lucide="message-circle"></i>
-        <span class="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-2 transition-all duration-500 whitespace-nowrap font-bold">¿Dudas? Escríbenos</span>
+    <!-- WhatsApp Floating Action Button (FAB) -->
+    <a href="https://wa.me/5491121624678" target="_blank" 
+       class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white p-4 rounded-2xl shadow-[0_20px_40px_rgba(37,211,102,0.4)] hover:scale-110 active:scale-95 transition-material flex items-center group">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-3 transition-all duration-500 whitespace-nowrap font-bold">Consultar ahora</span>
     </a>
 
-    <!-- Navbar -->
-    <nav id="navbar" class="fixed w-full z-40 transition-all duration-300 py-6">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-40 py-8 nav-glass">
         <div class="container mx-auto px-6 flex justify-between items-center">
-            <div class="flex items-center space-x-2">
-                <div class="bg-blue-600 p-1.5 rounded-lg"><i data-lucide="book-open" class="text-white"></i></div>
-                <span class="text-2xl font-bold text-white" id="logo-text">A-English<span class="text-blue-500">.</span></span>
+            <div class="flex items-center space-x-3 cursor-pointer">
+                <div class="bg-blue-600 p-2 rounded-xl shadow-lg shadow-blue-600/20">
+                    <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                </div>
+                <span class="text-2xl font-black tracking-tighter text-white transition-colors duration-300" id="logo-text">
+                    A-ENGLISH CENTER
+                </span>
             </div>
-            <div class="hidden md:flex items-center space-x-8 text-white/90 font-semibold" id="nav-links">
-                <a href="#cursos" class="hover:text-blue-400 transition-colors">Cursos</a>
-                <a href="#metodologia" class="hover:text-blue-400 transition-colors">Metodología</a>
-                <a href="#contacto" class="bg-blue-600 text-white px-6 py-2.5 rounded-full hover:bg-blue-700 transition-all">Empezar ahora</a>
+            
+            <div class="hidden md:flex items-center space-x-10 text-white font-medium transition-colors duration-300" id="nav-links">
+                <a href="#cursos" class="hover:text-blue-400 transition-material">Programas</a>
+                <a href="#metodologia" class="hover:text-blue-400 transition-material">Metodología</a>
+                <a href="#contacto" class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition-material shadow-xl shadow-blue-600/20">Inscribirse</a>
             </div>
+
+            <!-- Mobile Burger -->
+            <button class="md:hidden text-white" id="mobile-toggle">
+                <i data-lucide="menu"></i>
+            </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="relative h-screen flex items-center overflow-hidden bg-slate-900">
+    <!-- Hero Section con Background Video -->
+    <section class="relative h-screen flex items-center bg-slate-950 overflow-hidden">
         <div class="absolute inset-0 z-0">
-            <!-- Video de fondo mejorado -->
-            <video autoplay muted loop playsinline class="w-full h-full object-cover opacity-60">
-                <source src="https://assets.mixkit.co/videos/preview/mixkit-group-of-friends-studying-in-the-university-library-4103-large.mp4" type="video/mp4">
+            <!-- Video de fondo optimizado -->
+            <video autoplay muted loop playsinline class="w-full h-full object-cover opacity-60 scale-105">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-working-overtime-at-the-office-15743-large.mp4" type="video/mp4">
             </video>
-            <div class="absolute inset-0 video-overlay"></div>
+            <div class="absolute inset-0 hero-overlay"></div>
         </div>
 
         <div class="container mx-auto px-6 relative z-10">
-            <div class="max-w-4xl animate-fade">
-                <div class="inline-flex items-center space-x-2 bg-blue-500/20 backdrop-blur-md border border-blue-400/30 text-blue-300 px-4 py-2 rounded-full mb-8">
-                    <i data-lucide="zap" class="w-4 h-4"></i>
-                    <span class="text-xs font-bold uppercase tracking-widest">Inscripciones 2024 Abiertas</span>
+            <div class="max-w-4xl opacity-0 translate-y-12 transition-all duration-1000 ease-out" id="hero-content">
+                <div class="inline-flex items-center space-x-3 bg-white/10 backdrop-blur-md border border-white/20 text-white px-5 py-2 rounded-full mb-10">
+                    <span class="flex h-2 w-2 rounded-full bg-blue-400 animate-pulse"></span>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em]">English for Professionals & Academic Excellence</span>
                 </div>
-                <h1 class="text-5xl md:text-8xl font-black text-white leading-tight mb-6 tracking-tight">Hablá Inglés <br><span class="text-blue-400">Sin Fronteras.</span></h1>
-                <p class="text-lg md:text-xl text-slate-200 mb-10 max-w-2xl leading-relaxed">Clases personalizadas y profesores certificados para que logres fluidez real desde el primer día.</p>
+                
+                <h1 class="text-6xl md:text-[90px] font-black text-white leading-[0.95] mb-8 tracking-tighter italic">
+                    POTENCIÁ TU <br>
+                    <span class="text-blue-500">COMUNICACIÓN.</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-slate-300 mb-12 max-w-2xl leading-relaxed font-light">
+                    Clases diseñadas para resultados reales. Aprendé inglés con una metodología dinámica que se adapta a tus metas profesionales.
+                </p>
+                
                 <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
-                    <a href="#contacto" class="bg-blue-600 hover:bg-blue-500 text-white px-10 py-5 rounded-2xl font-bold text-lg transition-all text-center shadow-xl shadow-blue-600/30">Empezar ahora</a>
-                    <a href="https://wa.me/5491121624678" class="glass text-white px-10 py-5 rounded-2xl font-bold text-lg text-center hover:bg-white/20 transition-all">Test de Nivel</a>
+                    <a href="#contacto" class="bg-blue-600 hover:bg-blue-500 text-white px-12 py-6 rounded-2xl font-black text-lg transition-material text-center shadow-2xl shadow-blue-600/30">
+                        EMPEZAR AHORA
+                    </a>
+                    <a href="https://wa.me/5491121624678" class="bg-white/5 backdrop-blur-md text-white border border-white/20 px-12 py-6 rounded-2xl font-bold text-lg text-center hover:bg-white/20 transition-material flex items-center justify-center gap-3">
+                        <i data-lucide="play-circle" class="w-6 h-6"></i> Ver Niveles
+                    </a>
                 </div>
             </div>
         </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce text-white/30">
+            <i data-lucide="chevron-down" class="w-8 h-8"></i>
+        </div>
     </section>
 
-    <!-- Cursos -->
-    <section id="cursos" class="py-24 bg-slate-50">
+    <!-- Programas Section -->
+    <section id="cursos" class="py-32 bg-white relative">
         <div class="container mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4">Nuestros Programas</h2>
-                <h3 class="text-4xl font-black text-slate-900">Cursos a tu medida</h3>
+            <div class="text-center mb-24 reveal">
+                <h2 class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4 italic">Nuestros Cursos</h2>
+                <h3 class="text-4xl md:text-6xl font-black text-slate-900 tracking-tight">Formación de primer nivel</h3>
             </div>
-            <div class="grid md:grid-cols-3 gap-8">
+            
+            <div class="grid md:grid-cols-3 gap-10">
                 <!-- Card 1 -->
-                <div class="bg-white p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all border border-slate-100 group">
-                    <div class="bg-blue-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
-                        <i data-lucide="globe" class="text-blue-600 group-hover:text-white"></i>
+                <div class="card-material p-12 reveal">
+                    <div class="bg-blue-50 w-20 h-20 rounded-3xl flex items-center justify-center mb-10">
+                        <i data-lucide="book-open" class="text-blue-600 w-10 h-10"></i>
                     </div>
-                    <h4 class="text-2xl font-bold mb-4">Business English</h4>
-                    <p class="text-slate-600 mb-6">Dominá presentaciones y negociaciones internacionales.</p>
-                    <a href="#contacto" class="text-blue-600 font-bold flex items-center">Saber más <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></a>
+                    <h4 class="text-3xl font-black mb-6 text-slate-900">Adultos</h4>
+                    <p class="text-slate-600 mb-8 leading-relaxed">Programas dinámicos enfocados en la comunicación oral y fluidez inmediata para todas las edades.</p>
+                    <a href="https://wa.me/5491121624678" class="text-blue-600 font-bold inline-flex items-center group">
+                        Más información <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform"></i>
+                    </a>
                 </div>
+
                 <!-- Card 2 -->
-                <div class="bg-white p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all border border-slate-100 group">
-                    <div class="bg-amber-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 transition-colors">
-                        <i data-lucide="star" class="text-amber-500 group-hover:text-white"></i>
+                <div class="card-material p-12 reveal" style="transition-delay: 150ms;">
+                    <div class="bg-indigo-50 w-20 h-20 rounded-3xl flex items-center justify-center mb-10">
+                        <i data-lucide="briefcase" class="text-indigo-600 w-10 h-10"></i>
                     </div>
-                    <h4 class="text-2xl font-bold mb-4">Exámenes</h4>
-                    <p class="text-slate-600 mb-6">Preparación para First (FCE), Advanced (CAE) y IELTS.</p>
-                    <a href="#contacto" class="text-blue-600 font-bold flex items-center">Saber más <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></a>
+                    <h4 class="text-3xl font-black mb-6 text-slate-900">Business</h4>
+                    <p class="text-slate-600 mb-8 leading-relaxed">Inglés corporativo para presentaciones, reuniones internacionales y crecimiento en tu carrera global.</p>
+                    <a href="https://wa.me/5491121624678" class="text-blue-600 font-bold inline-flex items-center group">
+                        Más información <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform"></i>
+                    </a>
                 </div>
+
                 <!-- Card 3 -->
-                <div class="bg-white p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all border border-slate-100 group">
-                    <div class="bg-emerald-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-500 transition-colors">
-                        <i data-lucide="users" class="text-emerald-500 group-hover:text-white"></i>
+                <div class="card-material p-12 reveal" style="transition-delay: 300ms;">
+                    <div class="bg-emerald-50 w-20 h-20 rounded-3xl flex items-center justify-center mb-10">
+                        <i data-lucide="award" class="text-emerald-600 w-10 h-10"></i>
                     </div>
-                    <h4 class="text-2xl font-bold mb-4">Conversación</h4>
-                    <p class="text-slate-600 mb-6">Fluidez real y pérdida de timidez al hablar.</p>
-                    <a href="#contacto" class="text-blue-600 font-bold flex items-center">Saber más <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></a>
+                    <h4 class="text-3xl font-black mb-6 text-slate-900">Exámenes</h4>
+                    <p class="text-slate-600 mb-8 leading-relaxed">Preparación intensiva para certificaciones internacionales: Cambridge (FCE, CAE, CPE) e IELTS.</p>
+                    <a href="https://wa.me/5491121624678" class="text-blue-600 font-bold inline-flex items-center group">
+                        Más información <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform"></i>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Metodología (Placeholder) -->
-    <section id="metodologia" class="py-24 bg-white">
-        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-            <div>
-                <h3 class="text-4xl font-black mb-6">Metodología 100% Práctica</h3>
-                <p class="text-slate-600 text-lg mb-6">No perdemos tiempo en gramática aburrida. Te enseñamos a comunicarte en situaciones reales desde la primera clase.</p>
-                <ul class="space-y-4">
-                    <li class="flex items-center space-x-3"><i data-lucide="check-circle" class="text-blue-600"></i> <span>Grupos reducidos</span></li>
-                    <li class="flex items-center space-x-3"><i data-lucide="check-circle" class="text-blue-600"></i> <span>Material digital exclusivo</span></li>
-                    <li class="flex items-center space-x-3"><i data-lucide="check-circle" class="text-blue-600"></i> <span>Clases grabadas para repaso</span></li>
-                </ul>
-            </div>
-            <div class="rounded-3xl overflow-hidden shadow-2xl">
-                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80" alt="Alumnos estudiando" class="w-full h-full object-cover">
-            </div>
-        </div>
-    </section>
-
-    <!-- Contacto -->
-    <section id="contacto" class="py-24 bg-slate-50">
+    <!-- Metodología Section -->
+    <section id="metodologia" class="py-32 bg-slate-900 text-white overflow-hidden">
         <div class="container mx-auto px-6">
-            <div class="bg-slate-900 rounded-[3rem] p-8 md:p-20 text-white flex flex-col lg:flex-row gap-16">
-                <div class="lg:w-1/2">
-                    <h2 class="text-4xl md:text-6xl font-black mb-8">¿Listo para <br><span class="text-blue-400">empezar?</span></h2>
-                    <div class="space-y-6">
-                        <a href="https://wa.me/5491121624678" class="flex items-center p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-all">
-                            <i data-lucide="message-circle" class="text-[#25D366] mr-4"></i>
-                            <div>
-                                <p class="text-xs text-slate-500 uppercase font-bold">WhatsApp</p>
-                                <p class="text-lg">+54 9 11 2162-4678</p>
-                            </div>
-                        </a>
-                        <a href="mailto:info@aenglishcenter.com.ar" class="flex items-center p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-all">
-                            <i data-lucide="mail" class="text-blue-400 mr-4"></i>
-                            <div>
-                                <p class="text-xs text-slate-500 uppercase font-bold">Email</p>
-                                <p class="text-lg">info@aenglishcenter.com.ar</p>
-                            </div>
-                        </a>
+            <div class="flex flex-col lg:flex-row items-center gap-20">
+                <div class="lg:w-1/2 reveal">
+                    <h2 class="text-blue-400 font-bold uppercase tracking-widest text-sm mb-6 italic">Metodología de Inmersión</h2>
+                    <h3 class="text-5xl md:text-7xl font-black mb-10 leading-none">Hablá desde <br>el minuto cero.</h3>
+                    <p class="text-xl text-slate-400 mb-10 leading-relaxed font-light">
+                        Nuestro enfoque pedagógico prioriza la producción oral. Simulamos entornos reales de comunicación para que ganes confianza y naturalidad.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8">
+                        <div>
+                            <div class="text-4xl font-black text-blue-500 mb-2">100%</div>
+                            <div class="text-slate-400 text-sm uppercase font-bold tracking-tighter">Personalizado</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-black text-blue-500 mb-2">+15</div>
+                            <div class="text-slate-400 text-sm uppercase font-bold tracking-tighter">Años de Trayectoria</div>
+                        </div>
                     </div>
                 </div>
-                <div class="lg:w-1/2 bg-white rounded-3xl p-8 md:p-12 text-slate-900">
-                    <h4 class="text-2xl font-bold mb-8 text-center">Solicitá información</h4>
-                    <form onsubmit="event.preventDefault(); alert('¡Mensaje enviado! Nos contactaremos pronto.');" class="space-y-6">
-                        <input type="text" placeholder="Nombre completo" class="w-full bg-slate-50 border-none rounded-xl p-4 outline-none focus:ring-2 focus:ring-blue-500" required>
-                        <input type="email" placeholder="Email" class="w-full bg-slate-50 border-none rounded-xl p-4 outline-none focus:ring-2 focus:ring-blue-500" required>
-                        <button class="w-full bg-blue-600 text-white font-bold py-5 rounded-2xl shadow-lg hover:bg-blue-700 transition-all">Enviar Consulta</button>
+                <div class="lg:w-1/2 relative reveal">
+                    <div class="rounded-[3rem] overflow-hidden rotate-3 hover:rotate-0 transition-material duration-700 shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1200" alt="Students studying" class="w-full h-[600px] object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto (Basado en Web Oficial) -->
+    <section id="contacto" class="py-32 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-start">
+                <div class="reveal">
+                    <h3 class="text-6xl font-black mb-12 tracking-tighter">¿Hablamos?</h3>
+                    
+                    <div class="space-y-12">
+                        <!-- Ubicación -->
+                        <div class="flex gap-8 group">
+                            <div class="w-16 h-16 rounded-2xl bg-slate-50 flex items-center justify-center text-slate-900 group-hover:bg-blue-600 group-hover:text-white transition-material">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-black mb-2">Visitanos</h4>
+                                <p class="text-slate-600">Av. Rivadavia 14.500, Ramos Mejía</p>
+                                <p class="text-slate-400">Provincia de Buenos Aires, Argentina</p>
+                            </div>
+                        </div>
+
+                        <!-- WhatsApp Direct -->
+                        <a href="https://wa.me/5491121624678" target="_blank" class="flex gap-8 group">
+                            <div class="w-16 h-16 rounded-2xl bg-[#25D366]/10 flex items-center justify-center text-[#25D366] group-hover:bg-[#25D366] group-hover:text-white transition-material">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-black mb-2">WhatsApp Directo</h4>
+                                <p class="text-slate-600">+54 9 11 2162-4678</p>
+                                <p class="text-blue-600 font-bold">Chatear ahora →</p>
+                            </div>
+                        </a>
+
+                        <!-- Email -->
+                        <div class="flex gap-8 group">
+                            <div class="w-16 h-16 rounded-2xl bg-slate-50 flex items-center justify-center text-slate-900 group-hover:bg-slate-900 group-hover:text-white transition-material">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-black mb-2">Consultas</h4>
+                                <p class="text-slate-600">info@aenglishcenter.com.ar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-12 rounded-[3rem] reveal">
+                    <h4 class="text-2xl font-black mb-10 italic">Dejanos tu mensaje</h4>
+                    <form onsubmit="event.preventDefault(); alert('¡Consulta enviada! Te contactaremos pronto.');" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <input type="text" placeholder="Tu Nombre" class="w-full bg-white border-none rounded-2xl p-5 focus:ring-2 focus:ring-blue-500 outline-none transition-all shadow-sm" required>
+                            <input type="text" placeholder="Tu Apellido" class="w-full bg-white border-none rounded-2xl p-5 focus:ring-2 focus:ring-blue-500 outline-none transition-all shadow-sm" required>
+                        </div>
+                        <input type="email" placeholder="Email de contacto" class="w-full bg-white border-none rounded-2xl p-5 focus:ring-2 focus:ring-blue-500 outline-none transition-all shadow-sm" required>
+                        <textarea placeholder="¿En qué nivel o curso estás interesado?" rows="4" class="w-full bg-white border-none rounded-2xl p-5 focus:ring-2 focus:ring-blue-500 outline-none transition-all shadow-sm resize-none" required></textarea>
+                        <button class="w-full bg-slate-900 text-white font-black py-6 rounded-2xl hover:bg-blue-600 transition-all shadow-xl uppercase tracking-widest text-sm">
+                            Enviar Consulta
+                        </button>
                     </form>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-16 text-slate-500 border-t border-white/5">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center items-center space-x-3 mb-8">
+                <i data-lucide="graduation-cap" class="text-blue-500 w-8 h-8"></i>
+                <span class="text-white font-black tracking-tighter text-xl italic">A-ENGLISH CENTER</span>
+            </div>
+            <p class="mb-8">Excelencia educativa en la enseñanza de la lengua inglesa.</p>
+            <div class="flex justify-center space-x-8 mb-12">
+                <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                <a href="#" class="hover:text-white transition-colors">Facebook</a>
+                <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+            </div>
+            <p class="text-xs">© 2024 A-English Center. Todos los derechos reservados. Ramos Mejía, Argentina.</p>
+        </div>
+    </footer>
+
     <script>
-        // Inicializar Iconos
+        // Init Lucide Icons
         lucide.createIcons();
 
-        // Cambio de color de Navbar al hacer scroll
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('navbar');
-            const logo = document.getElementById('logo-text');
-            const links = document.getElementById('nav-links');
-            if (window.scrollY > 50) {
-                nav.classList.add('bg-white', 'shadow-lg', 'py-4');
-                nav.classList.remove('py-6');
-                logo.classList.replace('text-white', 'text-slate-900');
-                links.classList.replace('text-white/90', 'text-slate-600');
-            } else {
-                nav.classList.remove('bg-white', 'shadow-lg', 'py-4');
-                nav.classList.add('py-6');
-                logo.classList.replace('text-slate-900', 'text-white');
-                links.classList.replace('text-slate-600', 'text-white/90');
-            }
+        // Reveal animations on scroll
+        const reveal = () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(el => {
+                const windowHeight = window.innerHeight;
+                const elementTop = el.getBoundingClientRect().top;
+                const elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    el.classList.add('active');
+                }
+            });
+        };
+
+        // Smooth Scroll for Nav Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
         });
+
+        // Navbar interaction on scroll
+        const navbar = document.getElementById('navbar');
+        const logoText = document.getElementById('logo-text');
+        const navLinks = document.getElementById('nav-links');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                navbar.classList.add('nav-active');
+                logoText.classList.replace('text-white', 'text-slate-900');
+                navLinks.classList.replace('text-white', 'text-slate-600');
+            } else {
+                navbar.classList.remove('nav-active');
+                logoText.classList.replace('text-slate-900', 'text-white');
+                navLinks.classList.replace('text-slate-600', 'text-white');
+            }
+            reveal();
+        });
+
+        // Hero Init Animation
+        window.addEventListener('load', () => {
+            const hero = document.getElementById('hero-content');
+            setTimeout(() => {
+                hero.style.opacity = '1';
+                hero.style.transform = 'translateY(0)';
+            }, 300);
+            reveal();
+        });
+
+        window.addEventListener('scroll', reveal);
     </script>
 </body>
 </html>
